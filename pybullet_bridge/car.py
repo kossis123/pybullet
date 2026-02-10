@@ -9,7 +9,6 @@ class car(Node):
         self.sub=self.create_subscription(Float64MultiArray,"/lado",self.callback,10)
         self.create_timer(1/240,self.load)
         p.connect(p.GUI)
-        
         p.setAdditionalSearchPath(pybullet_data.getDataPath())
         self.plane = p.loadURDF("plane.urdf")
         p.setGravity(0,0,-9.81)
