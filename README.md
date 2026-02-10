@@ -21,5 +21,5 @@ This repository contains a **ROS 2 package** to simulate and control a robot URD
 1. Clone this repository into your ROS 2 workspace:
 
 ```bash
-cd ~/ros2_ws/src
+c ~/ros2_ws/src
 git clone https://github.com/kossis123/pybullet_bridge.git
