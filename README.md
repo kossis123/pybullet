@@ -1,7 +1,8 @@
 # PyBullet ROS 2 Bridge
 
-This repository contains a **ROS 2 package** to simulate and control a robot URDF in **PyBullet** using a joystick.
-
+This repository contains a **ROS 2 package** to simulate and control a robot URDF in **PyBullet** .
+(Joystick feature for gripper1 urdf)
+(contains 2 different urdf that can be controlled through ros nodes)
 ## Features
 
 - Load robot URDF in PyBullet
